@@ -1,0 +1,14 @@
+﻿Library
+obj
+Logs
+Temp
+UserSettings
+
+.vs
+*.csproj
+Assembly-CSharp.csproj
+ProjectSettings/ProjectVersion.txt
+*.csproj
+
+Assembly-CSharp-Editor.csproj
+Build
